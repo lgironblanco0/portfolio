@@ -4,15 +4,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Luis Giron — Junior Frontend Developer. Portfolio de proyectos, habilidades y contacto.">
+    <title>Luis Giron — Desarrollo web y SEO en Donostia</title>
+    <meta name="description" content="Desarrollador web y SEO en Donostia-San Sebastián. Webs rápidas, accesibles y optimizadas para Google con HTML, CSS, JavaScript y WordPress.">
+    <meta name="author" content="Luis Giron">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="theme-color" content="#FFFFFF">
-    <title>Luis Giron — Frontend Developer</title>
+    <link rel="canonical" href="https://lgironblanco0.github.io/portfolio/">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Luis Giron">
+    <meta property="og:title" content="Luis Giron — Desarrollo web y SEO">
+    <meta property="og:description" content="Webs rápidas, claras y preparadas para posicionar en Google. Proyectos, servicios y contacto.">
+    <meta property="og:url" content="https://lgironblanco0.github.io/portfolio/">
+    <meta property="og:image" content="https://lgironblanco0.github.io/portfolio/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Luis Giron — Desarrollo web y SEO">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Luis Giron — Desarrollo web y SEO">
+    <meta name="twitter:description" content="Webs rápidas, claras y preparadas para posicionar en Google.">
+    <meta name="twitter:image" content="https://lgironblanco0.github.io/portfolio/images/og-image.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://lgironblanco0.github.io/portfolio/#luis",
+                "name": "Luis Giron",
+                "jobTitle": "Desarrollador web y especialista SEO",
+                "url": "https://lgironblanco0.github.io/portfolio/",
+                "image": "https://lgironblanco0.github.io/portfolio/images/og-image.jpg",
+                "address": { "@type": "PostalAddress", "addressLocality": "Donostia-San Sebastián", "addressCountry": "ES" },
+                "knowsAbout": ["Desarrollo web", "SEO", "HTML", "CSS", "JavaScript", "WordPress"],
+                "sameAs": [
+                    "https://github.com/lgironblanco0",
+                    "https://www.linkedin.com/in/lgironblanco/"
+                ]
+            },
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://lgironblanco0.github.io/portfolio/#servicios",
+                "name": "Luis Giron — Desarrollo web y SEO",
+                "url": "https://lgironblanco0.github.io/portfolio/",
+                "image": "https://lgironblanco0.github.io/portfolio/images/og-image.jpg",
+                "founder": { "@id": "https://lgironblanco0.github.io/portfolio/#luis" },
+                "areaServed": "ES",
+                "address": { "@type": "PostalAddress", "addressLocality": "Donostia-San Sebastián", "addressCountry": "ES" },
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo web", "description": "Webs y landing pages a medida, responsive y rápidas, con HTML, CSS, JavaScript o WordPress." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Posicionamiento SEO", "description": "Auditoría y SEO técnico y on-page: velocidad, estructura, metadatos y datos estructurados." } }
+                    ]
+                }
+            }
+        ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=editorial-v2">
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=servicios-v1">
+    <script src="js/main.js?v=servicios-v1" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -28,13 +86,14 @@
 
             <a class="availability" href="#contacto">
                 <span class="availability-dot"></span>
-                Disponible para oportunidades
+                Disponible para nuevos proyectos
             </a>
 
             <details class="site-menu">
                 <summary>Menú <span aria-hidden="true">+</span></summary>
                 <nav class="menu-links" aria-label="Navegación principal">
                     <a href="#sobre-mi">Sobre mí <span class="text-arrow" aria-hidden="true">↘︎</span></a>
+                    <a href="#servicios">Servicios <span class="text-arrow" aria-hidden="true">↘︎</span></a>
                     <a href="#proyectos">Proyectos <span class="text-arrow" aria-hidden="true">↘︎</span></a>
                     <a href="#contacto">Contacto <span class="text-arrow" aria-hidden="true">↘︎</span></a>
                 </nav>
@@ -52,7 +111,7 @@
             <div class="hero-main">
                 <p class="eyebrow hero-eyebrow">
                     <span class="eyebrow-line"></span>
-                    Luis Giron / Desarrollador frontend
+                    Luis Giron / Desarrollo web y SEO
                 </p>
 
                 <h1 id="hero-title">
@@ -61,7 +120,7 @@
                 </h1>
 
                 <div class="hero-bottom">
-                    <p>Desarrollo experiencias digitales claras, útiles y cuidadas hasta el último detalle.</p>
+                    <p>Desarrollo webs rápidas, claras y preparadas para posicionar en Google, cuidadas hasta el último detalle.</p>
                     <a class="round-link" href="#proyectos" aria-label="Explorar proyectos">↘︎</a>
                 </div>
             </div>
@@ -71,7 +130,7 @@
                     <span class="scroll-icon" aria-hidden="true">↓︎</span>
                     <span>Desliza para explorar</span>
                 </a>
-                <p class="hero-index">HTML <span>/</span> CSS <span>/</span> JavaScript</p>
+                <p class="hero-index">Desarrollo web <span>/</span> SEO <span>/</span> WordPress</p>
             </div>
 
             <div class="hero-watermark" aria-hidden="true">LG®</div>
@@ -84,14 +143,14 @@
                     <h2 id="about-title">Curiosidad<br>convertida<br><span>en código.</span></h2>
 
                     <p class="about-copy">
-                        Soy desarrollador frontend  con formación práctica en HTML, CSS,
+                        Soy desarrollador web con formación práctica en HTML, CSS,
                         JavaScript (ES6+) y Git/GitHub. También he creado y optimizado sitios
-                        con WordPress y Elementor. Mi experiencia en operaciones y atención al
+                        con WordPress y Elementor, cuidando la velocidad y el posicionamiento SEO. Mi experiencia en operaciones y atención al
                         cliente me enseñó a coordinar tareas, mejorar procesos y resolver
                         problemas con agilidad.
                     </p>
 
-                    <a class="text-link" href="#contacto">Un poco más de mí <span class="text-arrow" aria-hidden="true">↘︎</span></a>
+                    <a class="text-link" href="#servicios">Qué puedo hacer por ti <span class="text-arrow" aria-hidden="true">↘︎</span></a>
                 </div>
 
                 <div class="about-skills">
@@ -134,11 +193,54 @@
             </div>
         </section>
 
+        <section class="section services-section" id="servicios" aria-labelledby="services-title">
+            <div class="container">
+                <div class="projects-intro reveal">
+                    <div>
+                        <p class="eyebrow section-label">02 / Servicios</p>
+                        <h2 id="services-title">Webs que funcionan.<br><span>Y que se encuentran.</span></h2>
+                    </div>
+                    <p class="projects-aside">
+                        Dos servicios que se complementan: una web bien hecha
+                        y el trabajo necesario para que la encuentren en Google.
+                    </p>
+                </div>
+
+                <div class="service-list">
+                    <article class="service reveal">
+                        <div class="skill-top"><span>01</span><span>Desarrollo</span></div>
+                        <h3>Desarrollo web</h3>
+                        <p class="service-copy">Webs y landing pages a medida, rápidas y adaptadas a cualquier pantalla. Código limpio o WordPress, según lo que necesite tu proyecto.</p>
+                        <ul class="service-points">
+                            <li>Landing pages y webs corporativas</li>
+                            <li>Diseño responsive y accesible</li>
+                            <li>HTML, CSS, JavaScript y WordPress</li>
+                            <li>Publicación y mantenimiento</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <div class="skill-top"><span>02</span><span>Posicionamiento</span></div>
+                        <h3>SEO</h3>
+                        <p class="service-copy">Reviso y mejoro tu web para que Google la entienda, la cargue rápido y la muestre a quien busca lo que ofreces.</p>
+                        <ul class="service-points">
+                            <li>Auditoría SEO técnica y on-page</li>
+                            <li>Velocidad y Core Web Vitals</li>
+                            <li>Títulos, metadatos y estructura</li>
+                            <li>Datos estructurados y sitemap</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <a class="text-link services-cta reveal" href="#contacto">Pide un presupuesto <span class="text-arrow" aria-hidden="true">↘︎</span></a>
+            </div>
+        </section>
+
         <section class="section projects-section" id="proyectos" aria-labelledby="projects-title">
             <div class="container">
                 <div class="projects-intro reveal">
                     <div>
-                        <p class="eyebrow section-label">02 / Trabajo seleccionado</p>
+                        <p class="eyebrow section-label">03 / Trabajo seleccionado</p>
                         <h2 id="projects-title">Pequeñas ideas.<br><span>Proyectos reales.</span></h2>
                     </div>
                     <p class="projects-aside">
@@ -153,14 +255,17 @@
                            href="https://lgironblanco0.github.io/Grid-Position/"
                            target="_blank" rel="noopener noreferrer"
                            aria-label="Abrir Grid Position">
-                            <img src="images/gridposition.jpg"
-                                 alt="Vista previa de Grid Position" loading="lazy">
+                            <picture>
+                                <source srcset="images/gridposition.webp" type="image/webp">
+                                <img src="images/gridposition.jpg" width="1400" height="788"
+                                     alt="Vista previa de Grid Position, web de seguimiento de Fórmula 1" loading="lazy" decoding="async">
+                            </picture>
                              <span class="preview-open" aria-hidden="true">↗︎</span>
                         </a>
 
                         <div class="project-meta">
-                            <span>02 / F1</span>
-                            <span>Fórmula 1 ·</span>
+                            <span>01 / F1</span>
+                            <span>Fórmula 1 · APIs</span>
                         </div>
 
                         <div class="project-main">
@@ -180,13 +285,16 @@
                            href="https://alfred-3mz8.onrender.com"
                            target="_blank" rel="noopener noreferrer"
                            aria-label="Abrir ALFRED">
-                            <img src="images/alfred-restaurante.jpg"
-                                 alt="Vista previa de ALFRED con la cuenta de una mesa y la carta" loading="lazy">
+                            <picture>
+                                <source srcset="images/alfred-restaurante.webp" type="image/webp">
+                                <img src="images/alfred-restaurante.jpg" width="1400" height="1050"
+                                     alt="Vista previa de ALFRED con la cuenta de una mesa y la carta" loading="lazy" decoding="async">
+                            </picture>
                              <span class="preview-open" aria-hidden="true">↗︎</span>
                         </a>
 
                         <div class="project-meta">
-                            <span>03 / ALFRED</span>
+                            <span>02 / ALFRED</span>
                             <span>Hostelería · En curso</span>
                         </div>
 
@@ -212,11 +320,11 @@
 
         <section class="contact-section" id="contacto" aria-labelledby="contact-title">
             <div class="container contact-content reveal">
-                <p class="eyebrow section-label">03 / ¿Hablamos?</p>
+                <p class="eyebrow section-label">04 / ¿Hablamos?</p>
                 <h2 id="contact-title">Hagamos algo<br><span>que importe.</span></h2>
 
                 <div class="contact-bottom">
-                    <p>Estoy abierto a nuevas oportunidades y colaboraciones. Si tienes una idea, conversemos.</p>
+                    <p>¿Necesitas una web nueva o mejorar el posicionamiento de la que ya tienes? Cuéntame tu proyecto y te respondo con una propuesta.</p>
                     <a class="contact-email" href="mailto:lgironblanco@gmail.com">
                         lgironblanco@gmail.com <span class="text-arrow" aria-hidden="true">↗︎</span>
                     </a>
@@ -236,45 +344,11 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <a class="footer-brand" href="#inicio" aria-label="Volver al inicio">LG<span>®</span></a>
-            <p>Diseñado y desarrollado con intención.</p>
+            <p>Desarrollado y optimizado con intención.</p>
             <a href="#inicio" class="back-top">Volver arriba <span class="text-arrow" aria-hidden="true">↑︎</span></a>
             <p>© <span data-current-year>2026</span> Luis Giron</p>
         </div>
     </footer>
 
-    <script>
-    (() => {
-        const year = document.querySelector("[data-current-year]");
-        if (year) year.textContent = new Date().getFullYear();
-
-        const menu = document.querySelector(".site-menu");
-        if (menu) {
-            menu.querySelectorAll("a").forEach(link => {
-                link.addEventListener("click", () => { menu.open = false; });
-            });
-            document.addEventListener("click", event => {
-                if (!menu.contains(event.target)) menu.open = false;
-            });
-        }
-
-        const items = document.querySelectorAll(".reveal");
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-        if (reduceMotion || !("IntersectionObserver" in window)) {
-            items.forEach(item => item.classList.add("is-visible"));
-        } else {
-            const observer = new IntersectionObserver((entries, obs) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("is-visible");
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-
-            items.forEach(item => observer.observe(item));
-        }
-    })();
-    </script>
 </body>
 </html>
