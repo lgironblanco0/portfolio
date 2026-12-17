@@ -7,7 +7,6 @@
     --line: #dedede;
     --soft: #f5f5f3;
     --font: "Geist", Arial, sans-serif;
-    --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
     --gutter: clamp(1.1rem, 5vw, 5rem);
 }
 
@@ -23,9 +22,8 @@ body {
     background: var(--white);
     color: var(--black);
     font-family: var(--font);
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6;
-    font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
 }
 
@@ -187,8 +185,10 @@ summary:focus-visible {
 
 .hero-topline {
     color: var(--gray);
-    font-size: .82rem;
-    font-weight: 500;
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
 }
 
 .hero-main {
@@ -201,8 +201,10 @@ summary:focus-visible {
 .eyebrow {
     margin: 0 0 1.4rem;
     color: var(--gray);
-    font-size: .9rem;
-    font-weight: 500;
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
 }
 
 .hero-eyebrow {
@@ -223,18 +225,16 @@ h1, h2, h3, p { margin-top: 0; }
 
 h1 {
     margin: 0;
-    font-family: var(--serif);
-    font-size: clamp(5rem, 15vw, 14.5rem);
-    font-weight: 400;
-    line-height: .86;
-    letter-spacing: -.035em;
+    font-size: clamp(5rem, 14.5vw, 13.5rem);
+    font-weight: 800;
+    line-height: .78;
+    letter-spacing: -.105em;
 }
 
 .hero-line {
     display: block;
     overflow: hidden;
-    padding: 0 .1em .2em 0;
-    margin-bottom: -.14em;
+    padding: .08em .08em .14em 0;
 }
 
 .hero-line > span {
@@ -304,7 +304,9 @@ h1 {
 .hero-index {
     margin: 0;
     color: var(--gray);
-    font-size: .82rem;
+    font-size: .7rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
 }
 
 .hero-index span { padding-inline: .35rem; color: #aaa; }
@@ -314,10 +316,9 @@ h1 {
     right: -1rem;
     bottom: 4rem;
     color: #f7f7f7;
-    font-family: var(--serif);
-    font-size: clamp(8rem, 24vw, 24rem);
-    font-weight: 400;
-    letter-spacing: -.05em;
+    font-size: clamp(7rem, 20vw, 20rem);
+    font-weight: 900;
+    letter-spacing: -.12em;
     line-height: .8;
     pointer-events: none;
     user-select: none;
@@ -364,17 +365,16 @@ h1 {
 .projects-intro h2,
 .contact-content h2 {
     margin: 0;
-    font-family: var(--serif);
     font-size: clamp(3.5rem, 6.8vw, 7.2rem);
-    font-weight: 400;
-    line-height: .92;
-    letter-spacing: -.03em;
+    font-weight: 800;
+    line-height: .9;
+    letter-spacing: -.09em;
     text-wrap: balance;
 }
 
 .about-intro h2 span,
 .projects-intro h2 span,
-.contact-content h2 span { color: var(--gray); }
+.contact-content h2 span { color: #777; }
 
 .about-copy {
     max-width: 29rem;
@@ -390,8 +390,8 @@ h1 {
     gap: 1rem;
     padding-bottom: .4rem;
     border-bottom: 1px solid var(--black);
-    font-size: .95rem;
-    font-weight: 600;
+    font-size: .85rem;
+    font-weight: 700;
     text-decoration: none;
 }
 
@@ -426,16 +426,17 @@ h1 {
     justify-content: space-between;
     gap: 1rem;
     color: var(--gray);
-    font-size: .85rem;
+    font-size: .7rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
 }
 
 .skill h3 {
     margin: 1.5rem 0 .6rem;
-    font-family: var(--serif);
-    font-size: clamp(2.4rem, 3.6vw, 3.8rem);
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: -.02em;
+    font-size: clamp(2rem, 3.2vw, 3.4rem);
+    font-weight: 800;
+    line-height: .95;
+    letter-spacing: -.075em;
 }
 
 .skill-bottom {
@@ -449,7 +450,7 @@ h1 {
     max-width: 23rem;
     margin: 0;
     color: var(--gray);
-    font-size: .95rem;
+    font-size: .9rem;
 }
 
 .skill-arrow { font-size: 1.2rem; transition: transform .2s ease; }
@@ -479,20 +480,19 @@ h1 {
 }
 
 .service h3 {
-    margin: 0 0 1rem;
-    font-family: var(--serif);
-    font-size: clamp(2.8rem, 4.6vw, 4.8rem);
-    font-weight: 400;
+    margin: 2.5rem 0 1rem;
+    font-size: clamp(2.2rem, 4vw, 4rem);
+    font-weight: 800;
     line-height: .95;
-    letter-spacing: -.025em;
+    letter-spacing: -.075em;
 }
 
 .service-copy {
     max-width: 30rem;
     margin: 0 0 1.75rem;
     color: var(--gray);
-    font-size: 1rem;
-    line-height: 1.65;
+    font-size: .95rem;
+    line-height: 1.7;
 }
 
 .service-points {
@@ -508,8 +508,8 @@ h1 {
     gap: 1rem;
     padding: .8rem 0;
     border-bottom: 1px solid var(--line);
-    font-size: .95rem;
-    font-weight: 500;
+    font-size: .85rem;
+    font-weight: 600;
 }
 
 .service-points li::after {
@@ -602,8 +602,10 @@ h1 {
     padding-block: 1rem;
     border-bottom: 1px solid var(--line);
     color: var(--gray);
-    font-size: .85rem;
-    font-weight: 500;
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .07em;
+    text-transform: uppercase;
 }
 
 .project-main {
@@ -616,19 +618,18 @@ h1 {
 
 .project-main h3 {
     margin: 0 0 .75rem;
-    font-family: var(--serif);
-    font-size: clamp(2.4rem, 3.6vw, 3.6rem);
-    font-weight: 400;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 800;
     line-height: 1;
-    letter-spacing: -.025em;
+    letter-spacing: -.075em;
 }
 
 .project-main p {
-    max-width: 34rem;
+    max-width: 35rem;
     margin: 0;
     color: var(--gray);
-    font-size: 1rem;
-    line-height: 1.65;
+    font-size: .95rem;
+    line-height: 1.7;
 }
 
 .project-actions {
@@ -641,8 +642,8 @@ h1 {
 .project-actions a {
     padding-bottom: .3rem;
     border-bottom: 1px solid var(--line);
-    font-size: .92rem;
-    font-weight: 600;
+    font-size: .82rem;
+    font-weight: 700;
     text-decoration: none;
     transition: border-color .2s ease;
 }
@@ -729,10 +730,9 @@ h1 {
 }
 
 .footer-brand {
-    font-family: var(--serif);
-    font-size: 1.6rem;
-    font-weight: 400;
-    letter-spacing: -.03em;
+    font-size: 1.35rem;
+    font-weight: 900;
+    letter-spacing: -.1em;
     text-decoration: none;
 }
 
@@ -840,12 +840,12 @@ h1 {
         padding-block: 1.2rem;
     }
 
-    .hero-topline { font-size: .75rem; }
+    .hero-topline { font-size: .58rem; letter-spacing: .06em; }
     .hero-main { padding-block: 4rem; }
 
     h1 {
-        font-size: clamp(4.2rem, 21vw, 6.8rem);
-        letter-spacing: -.03em;
+        font-size: clamp(3.7rem, 15vw, 5.7rem);
+        letter-spacing: -.1em;
     }
 
     .hero-line-offset { padding-left: .5rem; }
@@ -858,7 +858,7 @@ h1 {
 
     .hero-bottom p { font-size: 1rem; }
     .round-link { width: 2.8rem; height: 2.8rem; }
-    .hero-index { font-size: .75rem; }
+    .hero-index { font-size: .62rem; }
     .hero-watermark { right: -.4rem; bottom: 4rem; font-size: 8rem; }
 
     .section { padding-block: 5rem; }
@@ -873,8 +873,8 @@ h1 {
     .projects-intro { margin-bottom: 2.5rem; }
     .project-list { grid-template-columns: 1fr; gap: 3rem; }
     .project-preview { aspect-ratio: 1.1 / 1; }
-    .project-meta { font-size: .8rem; }
-    .project-main h3 { font-size: 2.6rem; }
+    .project-meta { font-size: .62rem; }
+    .project-main h3 { font-size: 2rem; }
     .contact-content h2 { font-size: clamp(3.7rem, 13vw, 5.5rem); }
 
     .social-links { gap: 1rem; }
