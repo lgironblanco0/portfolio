@@ -456,6 +456,70 @@ h1 {
 .skill-arrow { font-size: 1.2rem; transition: transform .2s ease; }
 .skill:hover .skill-arrow { transform: translate(3px, -3px); }
 
+/* SERVICIOS */
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .8rem;
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: clamp(1.25rem, 2.5vw, 2rem);
+    border: 1px solid var(--line);
+    background: var(--white);
+    transition: background .25s ease, border-color .25s ease;
+}
+
+.service:hover {
+    background: var(--soft);
+    border-color: #aaa;
+}
+
+.service h3 {
+    margin: 2.5rem 0 1rem;
+    font-size: clamp(2.2rem, 4vw, 4rem);
+    font-weight: 800;
+    line-height: .95;
+    letter-spacing: -.075em;
+}
+
+.service-copy {
+    max-width: 30rem;
+    margin: 0 0 1.75rem;
+    color: var(--gray);
+    font-size: .95rem;
+    line-height: 1.7;
+}
+
+.service-points {
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.service-points li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .8rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.service-points li::after {
+    content: "↗\FE0E";
+    color: var(--gray);
+    font-family: Arial, sans-serif;
+}
+
+.services-cta { margin-top: 2.5rem; }
+
 /* PROYECTOS */
 
 .projects-intro {
@@ -489,6 +553,12 @@ h1 {
     overflow: hidden;
     aspect-ratio: 1.12 / 1;
     background: var(--soft);
+}
+
+.project-preview picture {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .project-preview img {
@@ -743,6 +813,7 @@ h1 {
     }
 
     .projects-aside { max-width: 28rem; }
+    .service-list { grid-template-columns: 1fr; }
     .project-list { gap: 1.25rem; }
 
     .contact-bottom {
